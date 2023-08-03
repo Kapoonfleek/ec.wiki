@@ -1,0 +1,17 @@
+WIP
+
+# [⭐] **Current Playable Cards:**
+
+
+| Card          | Name | Primary Role | Release Date | Source | Obtainable |
+| ------------- | ------- | --- | ------------- | ------- | --- |
+| <img src="https://i.imgur.com/rVxgo28.png" alt="Glaceon Card" width="60" height="60"> | Glaceon | Ranged DPS | Launch | Starter | Yes |
+| <img src="https://i.imgur.com/KVLZOHM.png" alt="Umbreon Card" width="60" height="60"> | Umbreon | Melee DPS | Launch | Starter | Yes | 
+| <img src="https://i.imgur.com/3wVKI8k.png" alt="Vaporeon Card" width="60" height="60"> | Glaceon | Ranged DPS | Launch | Starter | Yes |
+| <img src="https://i.imgur.com/MsToWIh.png" alt="Ghazan Card" width="60" height="60"> | Ghazan | Ranged DPS | Launch | Stellar Chest | Yes |
+| <img src="https://i.imgur.com/dc7IFoQ.png" alt="Delphox Card" width="60" height="60"> | Delphox | Ranged DPS | 27.04.2023 | Level | Yes |
+
+
+# [⭐] **Legacy Cards**
+WIP
+
