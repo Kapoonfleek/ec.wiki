@@ -8,7 +8,7 @@ WIP
 | <img src="https://i.imgur.com/rVxgo28.png" alt="Glaceon Card" width="60" height="60"> | Glaceon | Ranged DPS | Launch | Starter | Yes |
 | <img src="https://i.imgur.com/KVLZOHM.png" alt="Umbreon Card" width="60" height="60"> | Umbreon | Melee DPS | Launch | Starter | Yes | 
 | <img src="https://i.imgur.com/3wVKI8k.png" alt="Vaporeon Card" width="60" height="60"> | Vaporeon | Healer | Launch | Starter | Yes |
-| <img src="https://i.imgur.com/MsToWIh.png" alt="Ghazan Card" width="60" height="60"> | Ghazan | Ranged DPS | Launch | Stellar Chest | Yes |
+| <img src="https://i.imgur.com/MsToWIh.png" alt="Ghazan Card" width="60" height="60"> | Ghazan | Ranged DPS | Launch | Stellar Chest | No |
 | <img src="https://i.imgur.com/dc7IFoQ.png" alt="Delphox Card" width="60" height="60"> | Delphox | Ranged DPS | 27.04.2023 | Level | Yes |
 | <img src="https://i.imgur.com/DE1KMCp.png" alt="Espeon Card" width="60" height="60"> | Espeon | Ranged DPS | 03.08.2023 | Secret Wonders | Yes |
 | <img src="https://i.imgur.com/M7l9VIB.png" alt="Cresselia Card" width="60" height="60"> | Cresselia | Ranged DPS/Hybrid Support | 06.08.2023 | Stellar Chest | Yes |
