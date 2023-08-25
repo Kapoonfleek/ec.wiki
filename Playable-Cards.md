@@ -4,7 +4,7 @@ WIP
 
 
 | Card          | Name | Primary Role | Release Date | Source | Obtainable | Element |
-| ------------- | ------- | --- | ------------- | ------- | --- |
+| ------------- | ------- | --- | ------------- | ------- | --- | --- |
 | <img src="https://i.imgur.com/rVxgo28.png" alt="Glaceon Card" width="60" height="60"> | Glaceon | Ranged DPS | Launch | Starter | Yes | Ice |
 | <img src="https://i.imgur.com/KVLZOHM.png" alt="Umbreon Card" width="60" height="60"> | Umbreon | Melee DPS | Launch | Starter | Yes | Dark |
 | <img src="https://i.imgur.com/3wVKI8k.png" alt="Vaporeon Card" width="60" height="60"> | Vaporeon | Healer | Launch | Starter | Yes | Water |
